@@ -33,8 +33,10 @@ Esta é a forma de usar o TeleFlow como extensão. A instalação local é feita
 3. Ative **Modo do desenvolvedor**.
 4. Clique em **Carregar sem compactação** (ou **Load unpacked**) e selecione a pasta extraída que contém `manifest.json`.
 5. Abra ou atualize o Telegram Web em [web.telegram.org](https://web.telegram.org/).
-6. Clique no ícone do TeleFlow na barra de ferramentas ou no menu de extensões para abrir/fechar o painel em lote. Opcionalmente, fixe a extensão na barra para encontrá-la mais facilmente.
-7. Para baixar um item, abra a mídia e use o botão de download adicionado pelo TeleFlow. Para baixar vários, abra uma conversa, abra o painel da extensão, inicie a varredura, selecione os itens, escolha uma pasta e comece o download.
+6. Com o Telegram Web aberto, clique no ícone do TeleFlow na barra de ferramentas (ou no menu de extensões). Esse clique abre ou fecha o painel de mídias. Se quiser, fixe o ícone na barra para facilitar o acesso.
+7. Para baixar várias mídias, abra a conversa desejada, clique no ícone do TeleFlow, mantenha a seção **Baixar** selecionada e clique em **Analisar**. Depois que os itens aparecerem na biblioteca, selecione os que deseja, escolha a pasta em **Salvar em** e clique no botão de download no rodapé do painel.
+
+O TeleFlow também tem download individual: com a extensão instalada e ativa, abra uma foto, vídeo ou story no visualizador do Telegram e use o botão de download que aparece nos controles da mídia. Esse botão é separado do ícone da extensão; o ícone abre o painel em lote. Os controles são carregados automaticamente quando você abre/atualiza uma página compatível do Telegram Web.
 
 Após atualizar os arquivos do projeto, volte à página de extensões, clique em **Recarregar** no cartão do TeleFlow e atualize a aba do Telegram. Se o ícone mostrar um aviso ou o painel não abrir, confirme que está numa página do Telegram Web compatível e atualize a aba.
 
